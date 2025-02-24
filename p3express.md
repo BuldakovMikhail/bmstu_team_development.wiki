@@ -62,6 +62,12 @@ tbd --- To be done (рус. Нужно будет сделать)
 ## После проекта (A35 - A37)
 |Шаг|Содержание|Статус|Результат|
 |-|-|-|-|
-|A35| Оценить полученные выгоды| tbd |  Анализ выполнения [критериев приемки](https://github.com/BuldakovMikhail/bmstu_team_development/wiki/%D0%A2%D0%97) Отчет о достижении учебных целей|
-|A36| Спланировать дополнительные действия| tbd |  План доработок в [issues](https://github.com/BuldakovMikhail/bmstu_team_development/issues) Рекомендации для следующих проектов|
-|A37| Фокусированная коммуникация| tbd |  Публикация итогов в [Wiki](https://github.com/BuldakovMikhail/bmstu_team_development/wiki)<br>- Рассылка благодарностей участникам|
+|A35| Оценить полученные выгоды| tbd |  Анализ выполнения [критериев приемки](https://github.com/BuldakovMikhail/bmstu_team_development/wiki/%D0%A2%D0%97) 
+
+Отчет о достижении учебных целей|
+|A36| Спланировать дополнительные действия| tbd |  План доработок в [issues](https://github.com/BuldakovMikhail/bmstu_team_development/issues) 
+
+Рекомендации для следующих проектов|
+|A37| Фокусированная коммуникация| tbd |  Публикация итогов в [Wiki](https://github.com/BuldakovMikhail/bmstu_team_development/wiki)
+
+ Рассылка благодарностей участникам|
